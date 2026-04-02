@@ -1,0 +1,564 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ganesh Mobile – Your Trusted Electronics Store</title>
+    <link
+        href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@300;400;500;600&family=Playfair+Display:wght@600;700&display=swap"
+        rel="stylesheet">
+    <script src="https://cdn.jsdelivr.net/npm/lucide@latest/dist/umd/lucide.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
+    <link rel="stylesheet" href="assets/css/style.css">
+</head>
+
+<body>
+
+    <!-- NAV -->
+    <nav>
+        <div class="nav-inner">
+            <a href="#" class="logo" aria-label="Ganesh Mobile">
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 254 56" height="52" fill="none" aria-hidden="true">
+                    <defs>
+                        <linearGradient id="gm-g" x1="0" y1="0" x2="1" y2="1">
+                            <stop offset="0%" stop-color="#003fb1" />
+                            <stop offset="100%" stop-color="#1a56db" />
+                        </linearGradient>
+                    </defs>
+                    <rect x="0" y="2" width="52" height="52" rx="14" fill="url(#gm-g)" />
+                    <text x="26" y="36" text-anchor="middle" font-family="'DM Sans', Arial, sans-serif" font-size="22"
+                        font-weight="700" letter-spacing="-1" fill="#ffffff">GM</text>
+                    <text x="62" y="28" font-family="'Playfair Display', Georgia, serif" font-size="20"
+                        font-weight="700" letter-spacing="-0.3" fill="#111c2d">Ganesh Mobile</text>
+                    <text x="62" y="45" font-family="'DM Sans', Arial, sans-serif" font-size="9" font-weight="500"
+                        letter-spacing="1.5" fill="#545f73">ELECTRONICS &amp; APPLIANCES</text>
+                </svg>
+            </a>
+            <ul>
+                <li><a href="#categories">Products</a></li>
+                <li><a href="#why">Why Us</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#contact" class="nav-cta">Contact Us</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- HERO -->
+    <section class="hero">
+        <div class="hero-inner">
+            <div>
+                <div class="hero-badge"><span>★</span> Trusted since 1998 · Champa, CG</div>
+                <h1>Your One-Stop Shop for <em>Electronics & Appliances</em></h1>
+                <p class="hero-desc">From the latest smartphones to home appliances — refrigerators, ACs, TVs, inverters
+                    and more. Visit us for the best deals and genuine products.</p>
+                <div class="hero-btns">
+                    <a href="#categories" class="btn-primary">Explore Products</a>
+                    <a href="#about" class="btn-outline">About Our Shop</a>
+                </div>
+                <div class="hero-stats">
+                    <div>
+                        <div class="stat-num">25+</div>
+                        <div class="stat-label">Years of Trust</div>
+                    </div>
+                    <div>
+                        <div class="stat-num">500+</div>
+                        <div class="stat-label">Happy Customers</div>
+                    </div>
+                    <div>
+                        <div class="stat-num">100+</div>
+                        <div class="stat-label">Products Available</div>
+                    </div>
+                </div>
+            </div>
+            <div class="hero-visual">
+                <!-- Smartphones: tall left column, spans 2 rows -->
+                <div class="hero-photo-col">
+                    <div class="hero-photo-card card-phones">
+                        <img src="assets/img/hero/smartphones.png" alt="Latest Smartphones">
+                        <div class="hero-photo-label">Smartphones</div>
+                    </div>
+                </div>
+                <!-- AC Units: wide top-right -->
+                <div class="hero-photo-col">
+                    <div class="hero-photo-card card-ac">
+                        <img src="assets/img/hero/ac.png" alt="AC Units">
+                        <div class="hero-photo-label">AC Units</div>
+                    </div>
+                    <!-- Smart TVs: bottom-middle -->
+                    <div class="hero-photo-card card-tv">
+                        <img src="assets/img/hero/tv.png" alt="Smart TVs">
+                        <div class="hero-photo-label">Smart TVs</div>
+                    </div>
+                    <!-- Info card: bottom-right -->
+                    <div class="hero-info-card">
+                        <div class="hero-info-icon"><i data-lucide="badge-check" class="icon"></i></div>
+                        <div class="hero-info-title">Official Brand Partners</div>
+                        <div class="hero-info-desc">The highest standards since 1998.</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- BRANDS STRIP -->
+    <div class="brands-strip">
+        <div class="brands-label">Brands We Carry</div>
+        <div class="marquee-wrapper">
+            <div class="marquee-track" id="marquee-track">
+
+                <!-- Samsung -->
+                <div class="brand-item">
+                    <img class="brand-logo" src="https://cdn.jsdelivr.net/npm/simple-icons@latest/icons/samsung.svg"
+                        alt="Samsung">
+                    <span class="brand-name">Samsung</span>
+                </div>
+                <!-- Apple -->
+                <div class="brand-item">
+                    <img class="brand-logo" src="https://cdn.jsdelivr.net/npm/simple-icons@latest/icons/apple.svg"
+                        alt="Apple">
+                    <span class="brand-name">Apple</span>
+                </div>
+                <!-- Xiaomi -->
+                <div class="brand-item">
+                    <img class="brand-logo" src="https://cdn.jsdelivr.net/npm/simple-icons@latest/icons/xiaomi.svg"
+                        alt="Xiaomi">
+                    <span class="brand-name">Xiaomi</span>
+                </div>
+                <!-- OnePlus -->
+                <div class="brand-item">
+                    <img class="brand-logo" src="https://cdn.jsdelivr.net/npm/simple-icons@latest/icons/oneplus.svg"
+                        alt="OnePlus">
+                    <span class="brand-name">OnePlus</span>
+                </div>
+                <!-- Realme -->
+                <div class="brand-item">
+                    <img class="brand-logo" src="assets/img/logos/realme.svg" alt="Realme">
+                    <span class="brand-name">Realme</span>
+                </div>
+                <!-- OPPO -->
+                <div class="brand-item">
+                    <img class="brand-logo" src="https://cdn.jsdelivr.net/npm/simple-icons@latest/icons/oppo.svg"
+                        alt="OPPO">
+                    <span class="brand-name">OPPO</span>
+                </div>
+                <!-- Vivo -->
+                <div class="brand-item">
+                    <img class="brand-logo" src="https://cdn.jsdelivr.net/npm/simple-icons@latest/icons/vivo.svg"
+                        alt="Vivo">
+                    <span class="brand-name">Vivo</span>
+                </div>
+                <!-- Sony -->
+                <div class="brand-item">
+                    <img class="brand-logo" src="https://cdn.jsdelivr.net/npm/simple-icons@latest/icons/sony.svg"
+                        alt="Sony">
+                    <span class="brand-name">Sony</span>
+                </div>
+                <!-- LG -->
+                <div class="brand-item">
+                    <img class="brand-logo" src="https://cdn.jsdelivr.net/npm/simple-icons@latest/icons/lg.svg"
+                        alt="LG">
+                    <span class="brand-name">LG</span>
+                </div>
+                <!-- Whirlpool -->
+                <div class="brand-item">
+                    <img class="brand-logo" src="assets/img/logos/whirlpool.svg" alt="Whirlpool">
+                    <span class="brand-name">Whirlpool</span>
+                </div>
+                <!-- Haier -->
+                <div class="brand-item">
+                    <img class="brand-logo" src="assets/img/logos/haier.svg" alt="Haier">
+                    <span class="brand-name">Haier</span>
+                </div>
+                <!-- Motorola -->
+                <div class="brand-item">
+                    <img class="brand-logo" src="https://cdn.jsdelivr.net/npm/simple-icons@latest/icons/motorola.svg"
+                        alt="Motorola">
+                    <span class="brand-name">Motorola</span>
+                </div>
+
+                <!-- Duplicate set for seamless loop -->
+                <div class="brand-item">
+                    <img class="brand-logo" src="https://cdn.jsdelivr.net/npm/simple-icons@latest/icons/samsung.svg"
+                        alt="Samsung">
+                    <span class="brand-name">Samsung</span>
+                </div>
+                <div class="brand-item">
+                    <img class="brand-logo" src="https://cdn.jsdelivr.net/npm/simple-icons@latest/icons/apple.svg"
+                        alt="Apple">
+                    <span class="brand-name">Apple</span>
+                </div>
+                <div class="brand-item">
+                    <img class="brand-logo" src="https://cdn.jsdelivr.net/npm/simple-icons@latest/icons/xiaomi.svg"
+                        alt="Xiaomi">
+                    <span class="brand-name">Xiaomi</span>
+                </div>
+                <div class="brand-item">
+                    <img class="brand-logo" src="https://cdn.jsdelivr.net/npm/simple-icons@latest/icons/oneplus.svg"
+                        alt="OnePlus">
+                    <span class="brand-name">OnePlus</span>
+                </div>
+                <div class="brand-item">
+                    <img class="brand-logo" src="assets/img/logos/realme.svg" alt="Realme">
+                    <span class="brand-name">Realme</span>
+                </div>
+                <div class="brand-item">
+                    <img class="brand-logo" src="https://cdn.jsdelivr.net/npm/simple-icons@latest/icons/oppo.svg"
+                        alt="OPPO">
+                    <span class="brand-name">OPPO</span>
+                </div>
+                <div class="brand-item">
+                    <img class="brand-logo" src="https://cdn.jsdelivr.net/npm/simple-icons@latest/icons/vivo.svg"
+                        alt="Vivo">
+                    <span class="brand-name">Vivo</span>
+                </div>
+                <div class="brand-item">
+                    <img class="brand-logo" src="https://cdn.jsdelivr.net/npm/simple-icons@latest/icons/sony.svg"
+                        alt="Sony">
+                    <span class="brand-name">Sony</span>
+                </div>
+                <div class="brand-item">
+                    <img class="brand-logo" src="https://cdn.jsdelivr.net/npm/simple-icons@latest/icons/lg.svg"
+                        alt="LG">
+                    <span class="brand-name">LG</span>
+                </div>
+                <div class="brand-item">
+                    <img class="brand-logo" src="assets/img/logos/whirlpool.svg" alt="Whirlpool">
+                    <span class="brand-name">Whirlpool</span>
+                </div>
+                <div class="brand-item">
+                    <img class="brand-logo" src="assets/img/logos/haier.svg" alt="Haier">
+                    <span class="brand-name">Haier</span>
+                </div>
+                <div class="brand-item">
+                    <img class="brand-logo" src="https://cdn.jsdelivr.net/npm/simple-icons@latest/icons/motorola.svg"
+                        alt="Motorola">
+                    <span class="brand-name">Motorola</span>
+                </div>
+
+            </div>
+        </div>
+        <p class="brands-disclaimer">All brand logos are trademarks of their respective owners. Displayed for
+            identification purposes only.</p>
+    </div>
+
+    <!-- CATEGORIES -->
+    <section id="categories">
+        <div class="section-inner">
+            <div class="section-label">What We Sell</div>
+            <h2>Our Product Categories</h2>
+            <p class="section-desc">We stock a wide range of electronics and home appliances from trusted brands at
+                competitive prices.</p>
+            <div class="categories-grid">
+                <div class="cat-card">
+                    <div class="cat-icon-wrap"><i data-lucide="smartphone" class="icon"></i></div>
+                    <div class="cat-name">Smartphones</div>
+                    <div class="cat-count">Samsung, Apple, Realme & more</div>
+                    <div class="cat-arrow">↗</div>
+                </div>
+                <div class="cat-card">
+                    <div class="cat-icon-wrap"><i data-lucide="tv-2" class="icon"></i></div>
+                    <div class="cat-name">Televisions</div>
+                    <div class="cat-count">Smart, LED, OLED · All sizes</div>
+                    <div class="cat-arrow">↗</div>
+                </div>
+                <div class="cat-card">
+                    <div class="cat-icon-wrap"><i data-lucide="refrigerator" class="icon"></i></div>
+                    <div class="cat-name">Refrigerators</div>
+                    <div class="cat-count">Single &amp; double door models</div>
+                    <div class="cat-arrow">↗</div>
+                </div>
+                <div class="cat-card">
+                    <div class="cat-icon-wrap"><i data-lucide="wind" class="icon"></i></div>
+                    <div class="cat-name">Air Conditioners</div>
+                    <div class="cat-count">Split, window &amp; inverter ACs</div>
+                    <div class="cat-arrow">↗</div>
+                </div>
+                <div class="cat-card">
+                    <div class="cat-icon-wrap"><i data-lucide="fan" class="icon"></i></div>
+                    <div class="cat-name">Coolers</div>
+                    <div class="cat-count">Desert &amp; personal coolers</div>
+                    <div class="cat-arrow">↗</div>
+                </div>
+                <div class="cat-card">
+                    <div class="cat-icon-wrap"><i data-lucide="washing-machine" class="icon"></i></div>
+                    <div class="cat-name">Washing Machines</div>
+                    <div class="cat-count">Front &amp; top load options</div>
+                    <div class="cat-arrow">↗</div>
+                </div>
+                <div class="cat-card">
+                    <div class="cat-icon-wrap"><i data-lucide="battery-charging" class="icon"></i></div>
+                    <div class="cat-name">Inverters &amp; Batteries</div>
+                    <div class="cat-count">Home UPS &amp; battery backup</div>
+                    <div class="cat-arrow">↗</div>
+                </div>
+                <div class="cat-card">
+                    <div class="cat-icon-wrap"><i data-lucide="package" class="icon"></i></div>
+                    <div class="cat-name">Almirahs</div>
+                    <div class="cat-count">Steel &amp; wooden wardrobes</div>
+                    <div class="cat-arrow">↗</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- WHY US — MAGIC BENTO -->
+    <section id="why">
+        <div class="section-inner">
+            <div class="section-label">Why Choose Us</div>
+            <h2>The Ganesh Mobile Difference</h2>
+            <p class="section-desc">We've been serving families in Champa for over 25 years with honest advice and
+                genuine products.</p>
+        </div>
+
+
+
+        <div id="bento-spotlight"></div>
+
+        <div class="bento-outer">
+            <div class="bento-grid" id="bento-grid">
+
+                <div class="bento-card">
+                    <div class="bento-label">Pricing</div>
+                    <div>
+                        <div class="bento-icon">
+                            <svg viewBox="0 0 24 24">
+                                <path d="M9 14l2 2 4-4" />
+                                <rect x="3" y="3" width="18" height="18" rx="3" />
+                            </svg>
+                        </div>
+                        <div class="bento-title">Best Price Guarantee</div>
+                        <div class="bento-desc">We match or beat any local competitor's price. Walk in with a quote.
+                        </div>
+                    </div>
+                </div>
+
+                <div class="bento-card">
+                    <div class="bento-label">Trust</div>
+                    <div>
+                        <div class="bento-icon">
+                            <svg viewBox="0 0 24 24">
+                                <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" />
+                                <path d="m9 12 2 2 4-4" />
+                            </svg>
+                        </div>
+                        <div class="bento-title">100% Genuine Products</div>
+                        <div class="bento-desc">Sourced from authorized distributors with valid warranty cards.</div>
+                    </div>
+                </div>
+
+                <div class="bento-card">
+                    <div class="bento-label">Finance</div>
+                    <div>
+                        <div class="bento-icon">
+                            <svg viewBox="0 0 24 24">
+                                <rect x="1" y="4" width="22" height="16" rx="2" />
+                                <line x1="1" y1="10" x2="23" y2="10" />
+                            </svg>
+                        </div>
+                        <div class="bento-title">Easy EMI Options</div>
+                        <div class="bento-desc">Buy now, pay later with 0% EMI on select products. We assist with all
+                            major bank schemes and financing options for every budget.</div>
+                    </div>
+                </div>
+
+                <div class="bento-card">
+                    <div class="bento-label">Support</div>
+                    <div>
+                        <div class="bento-icon">
+                            <svg viewBox="0 0 24 24">
+                                <path d="M3 18v-6a9 9 0 0 1 18 0v6" />
+                                <path d="M21 19a2 2 0 0 1-2 2h-1a2 2 0 0 1-2-2v-3a2 2 0 0 1 2-2h3z" />
+                                <path d="M3 19a2 2 0 0 0 2 2h1a2 2 0 0 0 2-2v-3a2 2 0 0 0-2-2H3z" />
+                            </svg>
+                        </div>
+                        <div class="bento-title">After-Sales Support</div>
+                        <div class="bento-desc">We assist with warranty claims, service requests, and follow-ups. You're
+                            not alone after your purchase — we stay with you.</div>
+                    </div>
+                </div>
+
+                <div class="bento-card">
+                    <div class="bento-label">Delivery</div>
+                    <div>
+                        <div class="bento-icon">
+                            <svg viewBox="0 0 24 24">
+                                <rect x="1" y="3" width="15" height="13" />
+                                <polygon points="16 8 20 8 23 11 23 16 16 16 16 8" />
+                                <circle cx="5.5" cy="18.5" r="2.5" />
+                                <circle cx="18.5" cy="18.5" r="2.5" />
+                            </svg>
+                        </div>
+                        <div class="bento-title">Home Delivery</div>
+                        <div class="bento-desc">Large appliances delivered and installed at your doorstep.</div>
+                    </div>
+                </div>
+
+                <div class="bento-card">
+                    <div class="bento-label">Guidance</div>
+                    <div>
+                        <div class="bento-icon">
+                            <svg viewBox="0 0 24 24">
+                                <line x1="12" y1="2" x2="12" y2="6" />
+                                <path d="M12 18a6 6 0 1 0 0-12 6 6 0 0 0 0 12z" />
+                                <line x1="12" y1="22" x2="12" y2="18" />
+                                <line x1="4.22" y1="4.22" x2="5.64" y2="5.64" />
+                                <line x1="18.36" y1="18.36" x2="19.78" y2="19.78" />
+                                <line x1="2" y1="12" x2="6" y2="12" />
+                                <line x1="18" y1="12" x2="22" y2="12" />
+                                <line x1="4.22" y1="19.78" x2="5.64" y2="18.36" />
+                                <line x1="18.36" y1="5.64" x2="19.78" y2="4.22" />
+                            </svg>
+                        </div>
+                        <div class="bento-title">Expert Guidance</div>
+                        <div class="bento-desc">Staff will help you find the right product for your budget.</div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section id="about">
+        <div class="section-inner">
+            <div class="about-inner">
+                <div class="about-visual">
+                    <div class="about-main-card">
+                        <div class="owner-avatar">G</div>
+                        <div class="owner-name">Ganesh Mobile</div>
+                        <div class="owner-role">Family-run shop · Champa, CG</div>
+                        <blockquote class="about-quote">
+                            "When I started this shop, I had one goal — give people honest advice and quality products
+                            at fair prices. That is still our promise today, to every customer who walks in."
+                        </blockquote>
+                        <div class="about-badges">
+                            <span class="about-badge">Est. 1998</span>
+                            <span class="about-badge">Authorized Dealer</span>
+                            <span class="about-badge">Champa, CG</span>
+                        </div>
+                    </div>
+                    <div class="floating-stat top-right">
+                        <div class="fs-num">500+</div>
+                        <div class="fs-label">Happy Customers</div>
+                    </div>
+                    <div class="floating-stat bot-left">
+                        <div class="fs-num">25+</div>
+                        <div class="fs-label">Years in Business</div>
+                    </div>
+                </div>
+                <div class="about-text">
+                    <div class="section-label">Our Story</div>
+                    <h2>A Trusted Name in Champa Since 1998</h2>
+                    <p>Ganesh Mobile started as a small mobile accessories shop with a simple idea — treat every
+                        customer like family. Over the years, we grew alongside our customers' needs, expanding into
+                        home appliances, electronics, and more.</p>
+                    <p>Today we stock everything from the latest smartphones to large home appliances, all under one
+                        roof at Modi Chowk, Champa. Festival seasons like Dussehra, Diwali and Dhanteras see us packed
+                        with families making important purchases — and we love being part of those moments.</p>
+                    <ul class="about-features">
+                        <li><span class="check">✓</span> Authorized dealer for all major brands</li>
+                        <li><span class="check">✓</span> Transparent pricing — no hidden charges</li>
+                        <li><span class="check">✓</span> Friendly, knowledgeable staff</li>
+                        <li><span class="check">✓</span> Special festive season offers every year</li>
+                        <li><span class="check">✓</span> Exchange &amp; upgrade options available</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section class="contact-strip" id="contact">
+        <div class="contact-inner">
+            <div>
+                <h2>Visit Us or Get in Touch</h2>
+                <p>Come to our store or drop us a message — we'll get back to you quickly.</p>
+                <div class="contact-info">
+                    <div class="contact-row">
+                        <div class="contact-icon"><i data-lucide="map-pin" class="icon"></i></div>
+                        <div>Modi Chowk, Champa Basti,<br>Champa, Chhattisgarh 495671</div>
+                    </div>
+                    <div class="contact-row">
+                        <div class="contact-icon"><i data-lucide="phone" class="icon"></i></div>
+                        <div>+91 98765 43210</div>
+                    </div>
+                    <div class="contact-row">
+                        <div class="contact-icon"><i data-lucide="clock" class="icon"></i></div>
+                        <div>Mon – Sat: 10:00 AM – 8:00 PM<br>Sun: 11:00 AM – 6:00 PM</div>
+                    </div>
+                    <div class="contact-row">
+                        <div class="contact-icon"><i data-lucide="navigation" class="icon"></i></div>
+                        <a href="https://maps.google.com/?q=Modi+Chowk,Champa+Basti,Champa,Chhattisgarh+495671"
+                            target="_blank"
+                            style="color:rgba(255,255,255,0.85); text-decoration:underline; font-size:14px;">Open in
+                            Google Maps →</a>
+                    </div>
+                </div>
+
+            </div>
+            <div class="contact-form-card">
+                <div class="form-title">Send Us a Message</div>
+                <div class="form-row">
+                    <label>Your Name</label>
+                    <input type="text" placeholder="e.g. Ramesh Sharma">
+                </div>
+                <div class="form-row">
+                    <label>Phone Number</label>
+                    <input type="tel" placeholder="+91 98765 43210">
+                </div>
+                <div class="form-row">
+                    <label>I'm Interested In</label>
+                    <select>
+                        <option value="">Select a product category</option>
+                        <option>Smartphones</option>
+                        <option>Television</option>
+                        <option>Refrigerator</option>
+                        <option>Air Conditioner</option>
+                        <option>Washing Machine</option>
+                        <option>Cooler</option>
+                        <option>Inverter / Battery</option>
+                        <option>Almirah</option>
+                        <option>Other</option>
+                    </select>
+                </div>
+                <div class="form-row">
+                    <label>Message (optional)</label>
+                    <textarea placeholder="Any specific model, budget, or questions…"></textarea>
+                </div>
+                <button class="form-submit" onclick="alert('Thank you! We will contact you soon.')">Send Enquiry
+                    →</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+        <div class="footer-inner">
+            <div class="footer-logo">
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 254 56" height="48" fill="none"
+                    aria-label="Ganesh Mobile">
+                    <defs>
+                        <linearGradient id="gm-g2" x1="0" y1="0" x2="1" y2="1">
+                            <stop offset="0%" stop-color="#003fb1" />
+                            <stop offset="100%" stop-color="#1a56db" />
+                        </linearGradient>
+                    </defs>
+                    <rect x="0" y="2" width="52" height="52" rx="14" fill="url(#gm-g2)" />
+                    <text x="26" y="36" text-anchor="middle" font-family="'DM Sans', Arial, sans-serif" font-size="22"
+                        font-weight="700" letter-spacing="-1" fill="#ffffff">GM</text>
+                    <text x="62" y="28" font-family="'Playfair Display', Georgia, serif" font-size="20"
+                        font-weight="700" letter-spacing="-0.3" fill="#111c2d">Ganesh Mobile</text>
+                    <text x="62" y="45" font-family="'DM Sans', Arial, sans-serif" font-size="9" font-weight="500"
+                        letter-spacing="1.5" fill="#545f73">ELECTRONICS &amp; APPLIANCES</text>
+                </svg>
+            </div>
+            <div>© 2025 Ganesh Mobile. All rights reserved.</div>
+            <div>Made with ♥ in Champa, Chhattisgarh</div>
+        </div>
+    </footer>
+
+    <script src="assets/js/main.js" defer></script>
+</body>
+
+</html>

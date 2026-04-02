@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 260 60" fill="none" role="img" aria-label="Ganesh Mobile – Electronics & Appliances">
+
+  <defs>
+    <!-- Signature Gradient: primary → primary_container per DESIGN.md §2 -->
+    <linearGradient id="gm-grad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%"   stop-color="#003fb1"/>
+      <stop offset="100%" stop-color="#1a56db"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Monogram icon: xl roundedness (rx=14 ≈ 1.5rem) per DESIGN.md §6 Don't -->
+  <rect x="0" y="4" width="52" height="52" rx="14" fill="url(#gm-grad)"/>
+
+  <!-- GM lettermark: bold condensed, white, architectural feel -->
+  <text
+    x="26" y="37"
+    text-anchor="middle"
+    font-family="'DM Sans', 'Inter', Arial, sans-serif"
+    font-size="22"
+    font-weight="700"
+    letter-spacing="-1"
+    fill="#ffffff"
+  >GM</text>
+
+  <!-- Brand name: Newsreader/Playfair Display serif per DESIGN.md §3 -->
+  <text
+    x="64" y="29"
+    font-family="'Playfair Display', 'Newsreader', Georgia, serif"
+    font-size="20"
+    font-weight="700"
+    letter-spacing="-0.4"
+    fill="#111c2d"
+  >Ganesh Mobile</text>
+
+  <!-- Tagline: Inter sans, uppercase label-md per DESIGN.md §3 Scale Contrast -->
+  <text
+    x="64" y="46"
+    font-family="'DM Sans', 'Inter', Arial, sans-serif"
+    font-size="9.5"
+    font-weight="500"
+    letter-spacing="1.4"
+    fill="#545f73"
+  >ELECTRONICS &amp; APPLIANCES</text>
+
+</svg>
