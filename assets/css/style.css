@@ -107,6 +107,53 @@
             color: white !important;
         }
 
+        /* ── LANGUAGE TOGGLE ── */
+        #lang-toggle {
+            display: flex;
+            align-items: center;
+            gap: 6px;
+            background: linear-gradient(135deg, #fff7ed, #fff);
+            border: 1.5px solid #f59e42;
+            color: #b45309;
+            padding: 7px 16px;
+            border-radius: 30px;
+            font-size: 13px;
+            font-weight: 600;
+            font-family: 'DM Sans', sans-serif;
+            cursor: pointer;
+            transition: background 0.25s, color 0.25s, transform 0.15s, box-shadow 0.2s;
+            white-space: nowrap;
+            letter-spacing: 0.01em;
+            box-shadow: 0 2px 8px rgba(245, 158, 66, 0.15);
+            flex-shrink: 0;
+        }
+        #lang-toggle:hover {
+            background: linear-gradient(135deg, #f59e42, #fbbf24);
+            color: #fff;
+            border-color: #f59e42;
+            transform: translateY(-1px);
+            box-shadow: 0 6px 18px rgba(245, 158, 66, 0.35);
+        }
+        #lang-toggle.active {
+            background: linear-gradient(135deg, #1a56db, #3b72e8);
+            border-color: #1a56db;
+            color: #fff;
+            box-shadow: 0 4px 14px rgba(26, 86, 219, 0.3);
+        }
+        #lang-toggle.active:hover {
+            background: linear-gradient(135deg, #3b72e8, #1a56db);
+            box-shadow: 0 6px 18px rgba(26, 86, 219, 0.4);
+        }
+        /* Flip animation on toggle */
+        #lang-toggle-text {
+            display: inline-block;
+            transition: transform 0.3s ease, opacity 0.2s;
+        }
+        #lang-toggle.switching #lang-toggle-text {
+            transform: rotateX(90deg);
+            opacity: 0;
+        }
+
         /* ── HERO ── */
         .hero {
             background: linear-gradient(135deg, #f0f4ff 0%, #e8f0fe 50%, #fef9f5 100%);
@@ -1151,35 +1198,121 @@
         }
 
         /* ── RESPONSIVE ── */
-        @media (max-width: 768px) {
 
-            .hero-inner,
-            .about-inner,
-            .contact-inner {
+        /* ── Tablet (≤ 900px) ── */
+        @media (max-width: 900px) {
+            .hero-inner {
                 grid-template-columns: 1fr;
+                gap: 2rem;
             }
-
             .hero-visual {
+                display: grid;
+                grid-template-columns: 1fr 1fr;
+                grid-template-rows: 220px 180px;
+                gap: 12px;
+            }
+            .hero-photo-card.card-phones {
+                grid-column: 1;
+                grid-row: 1 / 3;
+            }
+            .hero-photo-card.card-ac {
+                grid-column: 2;
+                grid-row: 1;
+            }
+            .hero-photo-card.card-tv {
+                grid-column: 2;
+                grid-row: 2;
+            }
+            .hero-info-card {
                 display: none;
             }
-
-            .why-grid {
+            .about-inner {
                 grid-template-columns: 1fr;
+                gap: 2.5rem;
             }
-
-            nav ul {
-                display: none;
-            }
-
-            .hero-stats {
-                gap: 1.2rem;
-            }
-
             .floating-stat {
                 display: none;
             }
+            .contact-inner {
+                grid-template-columns: 1fr;
+                gap: 2.5rem;
+            }
+            .categories-grid {
+                grid-template-columns: repeat(auto-fill, minmax(160px, 1fr));
+            }
+            #lang-toggle {
+                padding: 6px 12px;
+                font-size: 12px;
+            }
         }
-    
+
+        /* ── Mobile (≤ 600px) ── */
+        @media (max-width: 600px) {
+            /* Nav */
+            nav { padding: 0 1rem; }
+            .nav-inner { height: 56px; }
+            nav ul { display: none; }
+            #lang-toggle { padding: 5px 10px; font-size: 12px; }
+
+            /* Hero */
+            .hero { padding: 48px 1.2rem 60px; }
+            .hero-visual { display: none; }
+            .hero-badge { font-size: 11px; }
+            h1 { font-size: clamp(1.7rem, 7vw, 2.4rem); }
+            .hero-desc { font-size: 15px; }
+            .hero-btns { flex-direction: column; gap: 10px; }
+            .btn-primary, .btn-outline {
+                text-align: center;
+                width: 100%;
+                padding: 13px 20px;
+            }
+            .hero-stats { gap: 1rem; flex-wrap: wrap; }
+            .stat-num { font-size: 22px; }
+
+            /* Sections */
+            section { padding: 56px 1.2rem; }
+            .section-desc { font-size: 15px; margin-bottom: 2rem; }
+            h2 { font-size: clamp(1.5rem, 5.5vw, 2rem); }
+
+            /* Brands strip */
+            .brands-strip { padding: 24px 0 16px; }
+            .brands-label { font-size: 11px; margin-bottom: 14px; }
+
+            /* Categories */
+            .categories-grid {
+                grid-template-columns: repeat(2, 1fr);
+                gap: 12px;
+            }
+            .cat-card { padding: 18px 14px; }
+            .cat-icon-wrap { width: 40px; height: 40px; border-radius: 10px; margin-bottom: 10px; }
+            .cat-name { font-size: 13px; }
+            .cat-count { font-size: 11px; }
+
+            /* Bento */
+            .bento-outer { padding: 20px 14px; border-radius: 16px; margin: 0 0 24px; }
+
+            /* About */
+            .about-main-card { padding: 24px 18px; }
+            .owner-avatar { width: 64px; height: 64px; font-size: 22px; }
+            .about-badges { flex-wrap: wrap; gap: 6px; }
+            .about-features li { font-size: 14px; }
+
+            /* Contact */
+            .contact-strip { padding: 48px 1.2rem; }
+            .contact-form-card { padding: 24px 18px; border-radius: 16px; }
+            .form-submit { padding: 13px 20px; font-size: 14px; }
+
+            /* Footer */
+            footer { padding: 28px 1.2rem; }
+            .footer-inner {
+                flex-direction: column;
+                gap: 10px;
+                text-align: center;
+                font-size: 13px;
+            }
+        }
+
+
 
             .bento-outer {
                 display: flex;
